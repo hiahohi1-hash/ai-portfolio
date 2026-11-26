@@ -3,9 +3,9 @@ import urllib.request                 # 인터넷에서 파일을 내려받는 �
 import pandas as pd                   # 표 형태 데이터를 다루는 라이브러리
  
 def load_med_data():                              # 데이터를 내려받고 읽어오는 함수
-    path = Path("datasets/warfarin.csv")          # 저장할 파일 위치를 정한다
+    path = Path("data/warfarin.csv")          # 저장할 파일 위치를 정한다
     if not path.is_file():                        # 파일이 아직 없을 때만 내려받는다
-        Path("datasets").mkdir(parents=True, exist_ok=True)   # 폴더가 없으면 만든다
+        Path("data").mkdir(parents=True, exist_ok=True)   # 폴더가 없으면 만든다
         url = "https://raw.githubusercontent.com/djdhillxn/warfarin/master/data/warfarin.csv"
                                                   # 공개된 와파린 데이터 주소
         urllib.request.urlretrieve(url, path)     # 주소에서 파일을 받아 path에 저장
