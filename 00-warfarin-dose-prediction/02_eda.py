@@ -8,7 +8,7 @@ import pandas as pd
 def load_med_data():
     path = Path("datasets/warfarin.csv")
     if not path.is_file():
-        Path("datasets").mkdir(parents=True, exist_ok=True)
+        Path("data").mkdir(parents=True, exist_ok=True)
         url = "https://raw.githubusercontent.com/djdhillxn/warfarin/master/data/warfarin.csv"
         urllib.request.urlretrieve(url, path)
     return pd.read_csv(path, encoding="utf-8-sig")
